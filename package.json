@@ -1,0 +1,22 @@
+{
+  "name": "flyalways-crm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FlyAlways CRM + API — backend NestJS (Postgres/Prisma, JWT) y panel de administración Next.js.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev --workspace api",
+    "dev:crm": "npm run dev --workspace crm",
+    "build": "npm run build --workspaces --if-present",
+    "build:api": "npm run build --workspace api",
+    "build:crm": "npm run build --workspace crm",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
